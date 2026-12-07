@@ -1,9 +1,11 @@
 import '../../scss/main.scss';
 
 document.addEventListener('DOMContentLoaded', async () => {
-  const { default: loadTargetXIframe } = await import('./loadTargetXIframe');
+  if (document.getElementById('targetx-form')) {
+    const { default: loadTargetXIframe } = await import('./loadTargetXIframe');
 
-  loadTargetXIframe();
+    loadTargetXIframe();
+  }
 });
 
 window.addEventListener('load', async () => {
