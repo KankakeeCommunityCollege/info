@@ -3,7 +3,6 @@ url: https://info.kcc.edu
 public-url: https://info.kcc.edu
 canonical_baseurl: https://info.kcc.edu
 port: 3000
-# BUILD
 theme: landing-page-gem
 timezone: America/Chicago
 google-tag_key: GTM-TNVWT2L
