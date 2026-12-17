@@ -1,0 +1,37 @@
+---
+title: 'Internal Server Error'
+layout: landing
+permalink: /500.html
+baseurl: '/'
+---
+
+<main id="content" class="positioning--min-height-100 positioning__offset-global-nav">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        {% include breadcrumbs.html %}
+        <h2 class="error__main-heading mb-3">{{ page.title }}</h2>
+        <h3 class="error__sub-heading">Something went wrong on our end. Please try again later.</h3>
+        <div class="card positioning__max-width-600 my-5">
+          <div class="card-header">
+            <svg xmlns="http://www.w3.org/2000/svg" height="32" viewBox="0 0 24 24" width="32" fill="#666666"><path d="M0 0h24v24H0V0z" fill="none"/><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+          </div>
+          <div class="card-body text-center">
+            <p>If you are still experiencing issues you can try <a
+              class="btn btn-primary"
+              href="https://www.kcc.edu"
+              >KCC's home page</a>
+            </p>
+            <form id="SearchTermForm" action="/500.html" class="form-inline">
+              <div class="input-group mx-auto">
+                <label class="typography__p my-auto" for="searchTermInput">You may also want to try a search:&nbsp;</label>
+                <input type="text" class="form-control" id="searchTermInput" placeholder="Search kcc.edu&nbsp;&hellip;" required autocomplete="off">
+                <button class="btn btn-outline-primary" type="submit">Search</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
